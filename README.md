@@ -49,15 +49,27 @@ Check version:
 python --version
 ```
 
-### 2️⃣ Run the Program
+## 🚀 How to Run the Application
 
-Open terminal inside the project folder and run:
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/Narender-9/ToDo-List-App.git
+```
+
+### 2️⃣ Go to Project Folder
+
+```bash
+cd ToDo-List-App
+```
+
+### 3️⃣ Run the Program
 
 ```bash
 python todolist.py
 ```
 
-The To-Do List window will open.
+The To-Do List GUI window will open.
 
 ---
 
