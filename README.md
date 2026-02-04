@@ -39,39 +39,31 @@ To-Do-List-App/
 
 ## 🚀 How to Run the Application
 
-### 1️⃣ Install Python
-
-Make sure Python 3.x is installed.
+1️⃣ Install Python  
+Make sure Python 3.x is installed on your system.
 
 Check version:
-
 ```bash
 python --version
 ```
 
-## 🚀 How to Run the Application
-
-### 1️⃣ Clone the Repository
-
+2️⃣ Clone the Repository
 ```bash
 git clone https://github.com/Narender-9/ToDo-List-App.git
 ```
 
-### 2️⃣ Go to Project Folder
-
+3️⃣ Go to Project Folder
 ```bash
 cd ToDo-List-App
 ```
 
-### 3️⃣ Run the Program
-
+4️⃣ Run the Program
 ```bash
 python todolist.py
 ```
 
 The To-Do List GUI window will open.
 
----
 
 ## 🧠 How It Works
 
